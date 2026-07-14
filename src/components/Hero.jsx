@@ -4,7 +4,7 @@ import ParticleCanvas from './ParticleCanvas'
 
 export default function Hero({ lang = 'en' }) {
   const content = lang === 'zh' ? {
-    badge: '2025 arXiv',
+    badge: '2026 arXiv',
     title: 'ASSEMCAD',
     subtitle: '从自然语言生成可生产的 CAD 装配体',
     desc: '首个基于公理的框架，结合大语言模型语义推理与确定性几何执行，从自然语言描述生成可验证的机械装配体。',
@@ -12,7 +12,7 @@ export default function Hero({ lang = 'en' }) {
     btnDemo: '在线演示',
     btnCode: '查看代码',
   } : {
-    badge: '2025 arXiv',
+    badge: '2026 arXiv',
     title: 'ASSEMCAD',
     subtitle: 'Production-Ready CAD Assembly Generation from Natural Language',
     desc: 'The first axiom-grounded framework that combines LLM semantic reasoning with deterministic geometric execution to generate verifiable mechanical assemblies from natural language.',
