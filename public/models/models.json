@@ -1,0 +1,6 @@
+{
+  "models": [
+    {"id": "tablet_stand_fixed_v2",   "label": "Tablet stand (v2)"},
+    {"id": "desktop_storage_box",     "label": "Desktop storage box"}
+  ]
+}

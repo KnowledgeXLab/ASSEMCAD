@@ -1,0 +1,120 @@
+<?xml version="1.0"?>
+<robot name="desktop_storage_box">
+  <link name="world"/>
+  <link name="cabinet">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/cabinet.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="tray">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="meshes/tray.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="drawer_lb">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 3.14159265 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_lb.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="drawer_rb">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 3.14159265 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_rb.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="drawer_lm">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 3.14159265 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_lm.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="drawer_rm">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 3.14159265 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_rm.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="drawer_lt">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 3.14159265 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_lt.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <link name="drawer_rt">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 3.14159265 0"/>
+      <geometry>
+        <mesh filename="meshes/drawer_rt.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="steel"><color rgba="0.75 0.78 0.82 1"/></material>
+    </visual>
+  </link>
+  <joint name="f_cabinet" type="fixed">
+    <parent link="world"/><child link="cabinet"/>
+    <origin xyz="0 0 0" rpy="0 -0 0"/>
+  </joint>
+  <joint name="f_tray" type="fixed">
+    <parent link="cabinet"/><child link="tray"/>
+    <origin xyz="0 0 0.165" rpy="0 1.2246468e-16 3.14159265"/>
+  </joint>
+  <joint name="J_drawer_lb" type="prismatic">
+    <parent link="cabinet"/><child link="drawer_lb"/>
+    <origin xyz="-0.059 -0.064 0.029" rpy="-3.14159265 1.11022302e-16 -3.14159265"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.000000" upper="0.124200" effort="100" velocity="3.14"/>
+  </joint>
+  <joint name="J_drawer_rb" type="prismatic">
+    <parent link="cabinet"/><child link="drawer_rb"/>
+    <origin xyz="0.059 -0.064 0.029" rpy="-3.14159265 1.11022302e-16 -3.14159265"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.000000" upper="0.124200" effort="100" velocity="3.14"/>
+  </joint>
+  <joint name="J_drawer_lm" type="prismatic">
+    <parent link="cabinet"/><child link="drawer_lm"/>
+    <origin xyz="-0.059 -0.064 0.082" rpy="-3.14159265 1.11022302e-16 -3.14159265"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.000000" upper="0.124200" effort="100" velocity="3.14"/>
+  </joint>
+  <joint name="J_drawer_rm" type="prismatic">
+    <parent link="cabinet"/><child link="drawer_rm"/>
+    <origin xyz="0.059 -0.064 0.082" rpy="-3.14159265 1.11022302e-16 -3.14159265"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.000000" upper="0.124200" effort="100" velocity="3.14"/>
+  </joint>
+  <joint name="J_drawer_lt" type="prismatic">
+    <parent link="cabinet"/><child link="drawer_lt"/>
+    <origin xyz="-0.059 -0.064 0.135" rpy="-3.14159265 1.11022302e-16 -3.14159265"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.000000" upper="0.124200" effort="100" velocity="3.14"/>
+  </joint>
+  <joint name="J_drawer_rt" type="prismatic">
+    <parent link="cabinet"/><child link="drawer_rt"/>
+    <origin xyz="0.059 -0.064 0.135" rpy="-3.14159265 1.11022302e-16 -3.14159265"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.000000" upper="0.124200" effort="100" velocity="3.14"/>
+  </joint>
+</robot>
